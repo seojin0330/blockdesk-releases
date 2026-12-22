@@ -1,3 +1,5 @@
+<img src="logo.png" width="96" height="96" alt="">
+
 # Blockdesk
 
 [한국어](README.md)
@@ -20,6 +22,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 - Change the server version, with an automatic backup first
 - Help with letting friends in: opening a router port, or playit.gg
 - Manage several computers on one screen, for example a Linux server from Windows
+- A pixel landscape for each server: day when it is on, night when it is off, with the people who are online standing in it
 - Separate accounts with their own permissions, Korean and English, a layout for phones
 
 ## Install on Windows
@@ -30,7 +33,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 
 Blockdesk keeps its files and your servers in the `Blockdesk` folder in your user folder. The Blockdesk icon near the clock opens the page again. Closing Blockdesk from that icon leaves the game servers running.
 
-To start with the computer, turn on "Start Blockdesk with the computer" in Blockdesk settings, General, and turn on "Start this server with the computer" in each server's settings.
+To start with the computer, turn on "Start Blockdesk with the computer" in Settings (top right), General, and turn on "Start this server with the computer" in each server's settings.
 
 ## Install on Linux
 
@@ -48,23 +51,23 @@ On a machine without a screen you do not need an account there. Connect it to an
 blockdesk pair
 ```
 
-Paste the code into Blockdesk on the other computer, under Blockdesk settings, Computers. If the two are in different places, connect them with a VPN such as Tailscale first.
+Paste the code into Blockdesk on the other computer, under Settings (top right), Computers. If the two are in different places, connect them with a VPN such as Tailscale first.
 
 If they cannot connect, a firewall on the Linux machine may be in the way. On Ubuntu, `sudo ufw allow 6180/tcp` opens the port of Blockdesk and `sudo ufw allow 25565/tcp` the port of the game.
 
 ## Get a new version
 
-In Blockdesk settings, General, choose Check for updates. If there is a new version, Blockdesk downloads it and switches to it while your game servers stay on. It never checks or installs anything by itself.
+In Settings (top right), General, choose Check for updates. If there is a new version, Blockdesk downloads it and switches to it while your game servers stay on. It never checks or installs anything by itself.
 
 ## Use it from other devices
 
-At first Blockdesk opens only on the computer it runs on. To use a phone on the same Wi-Fi, turn on "Access from other devices" in Blockdesk settings, General. The address starts with `https://` and shows a certificate warning the first time, because Blockdesk made the certificate itself.
+At first Blockdesk opens only on the computer it runs on. To use a phone on the same Wi-Fi, turn on "Open from other devices" in Settings (top right), General. The address starts with `https://` and shows a certificate warning the first time, because Blockdesk made the certificate itself.
 
 Do not open the panel's port (6180 by default) to the internet on your router. Use a VPN to manage it from outside.
 
 ## Backups
 
-Backups are ordinary zip files in `Blockdesk/backups`. You can open them without Blockdesk. If the computer breaks, they are gone with it, so enter an external drive or a synced cloud folder under "Copy to another folder too" on the server's Backups page.
+Backups are ordinary zip files in `Blockdesk/backups`. You can open them without Blockdesk. If the computer breaks, they are gone with it, so enter an external drive or a synced cloud folder under "Also copy to another folder" on the server's Backups page.
 
 ## If you forget your password
 
@@ -78,7 +81,7 @@ Linux: `blockdesk reset-password name`
 
 ## Remove it
 
-- Windows: turn off autostart in Blockdesk settings, turn off all servers, close Blockdesk from its icon, then delete the `Blockdesk` folder in your user folder and the shortcuts. Your worlds and backups are in that folder, so move them first if you need them.
+- Windows: turn off autostart in Settings (top right), General, turn off all servers, close Blockdesk from its icon, then delete the `Blockdesk` folder in your user folder and the shortcuts. Your worlds and backups are in that folder, so move them first if you need them.
 - Linux: turn off all servers, run `sudo blockdesk service remove`, then delete `~/Blockdesk` and `/usr/local/bin/blockdesk`.
 
 ## What Blockdesk connects to
