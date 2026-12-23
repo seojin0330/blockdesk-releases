@@ -57,7 +57,9 @@ If they cannot connect, a firewall on the Linux machine may be in the way. On Ub
 
 ## Get a new version
 
-In Settings (top right), General, choose Check for updates. If there is a new version, Blockdesk downloads it and switches to it while your game servers stay on. It never checks or installs anything by itself.
+In Settings (top right), General, choose Check for updates. If there is a new version, Blockdesk downloads it and switches to it while your game servers stay on.
+
+Blockdesk looks for a new version when it starts and once a day, and shows "New version" at the top of the page when there is one. It never installs anything by itself. To stop it from looking, turn off "Tell me about new versions" in the same place.
 
 ## Use it from other devices
 
@@ -86,7 +88,7 @@ Linux: `blockdesk reset-password name`
 
 ## What Blockdesk connects to
 
-It sends no usage data or statistics. It connects only when you use a feature that needs it.
+It sends no usage data or statistics. Apart from looking for new versions, it connects only when you use a feature that needs it.
 
 | When | Where |
 | --- | --- |
@@ -96,7 +98,7 @@ It sends no usage data or statistics. It connects only when you use a feature th
 | Looking up a player who is invited while the server is off | mojang.com |
 | When you choose Ask the router | your router, ipify.org |
 | When you choose Test from outside (sends the server address) | mcsrvstat.us |
-| When you choose Check for updates or Update | github.com |
+| Looking for a new version (at the start and once a day, can be turned off), and when you choose Check for updates or Update | github.com |
 
 ## Problems and wishes
 
