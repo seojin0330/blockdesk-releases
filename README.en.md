@@ -66,7 +66,13 @@ Blockdesk looks for a new version when it starts and once a day, and shows "New 
 
 At first Blockdesk opens only on the computer it runs on. To use a phone on the same Wi-Fi, turn on "Open from other devices" in Settings (top right), General. The address starts with `https://` and shows a certificate warning the first time, because Blockdesk made the certificate itself.
 
-Do not open the panel's port (6180 by default) to the internet on your router. Use a VPN to manage it from outside.
+Do not open the panel's port (6180 by default) to the internet on your router. Use the website below or a VPN to manage it from outside.
+
+### Manage it from the website (being tried out)
+
+Make a code under Settings, General, Connect to the website, and enter it at [blockdesk.my.id](https://blockdesk.my.id). You then get the same page anywhere, without an open port. It needs a KairoLab account with two-step sign-in, and only approved accounts can use it for now.
+
+The account that enters the code can manage every server and file, so keep the code to yourself. To stop, choose Disconnect in the same place.
 
 ## Backups
 
@@ -100,6 +106,7 @@ It sends no usage data or statistics. Apart from looking for new versions and me
 | When you choose Ask the router | your router, ipify.org |
 | You connected the game tunnel (while that server is on, players come in through it) | tunnel.kairolab.kr, relay.kairolab.kr |
 | When you choose Test from outside (sends the server address) | mcsrvstat.us |
+| When you connected it to the website (stays connected while Blockdesk is on; what you see there passes through it) | blockdesk.my.id, sso-api.kairolab.kr |
 | While the server is on and an address for your friends is saved (measures the ping every 15 seconds) | that address |
 | Looking for a new version (at the start and once a day, can be turned off), and when you choose Check for updates or Update | github.com |
 
