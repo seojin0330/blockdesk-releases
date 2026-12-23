@@ -21,7 +21,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 - Backups and restore; backups, restarts and commands on a schedule; a second copy in another folder
 - Find and install plugins and mods, check for updates, go back to the previous version if one misbehaves
 - Change the server version, with an automatic backup first
-- Help with letting friends in: opening a router port, or playit.gg
+- Help with letting friends in: a game tunnel (KairoLab, needs an invite code), opening a router port, or playit.gg
 - Manage several computers on one screen, for example a Linux server from Windows
 - A pixel landscape for each server: day when it is on, night when it is off, with the people who are online standing in it
 - Separate accounts with their own permissions, Korean and English, a layout for phones
@@ -98,6 +98,7 @@ It sends no usage data or statistics. Apart from looking for new versions and me
 | Finding plugins and checking for updates (sends hashes of the installed files) | modrinth.com |
 | Looking up a player who is invited while the server is off | mojang.com |
 | When you choose Ask the router | your router, ipify.org |
+| You connected the game tunnel (while that server is on, players come in through it) | tunnel.kairolab.kr, relay.kairolab.kr |
 | When you choose Test from outside (sends the server address) | mcsrvstat.us |
 | While the server is on and an address for your friends is saved (measures the ping every 15 seconds) | that address |
 | Looking for a new version (at the start and once a day, can be turned off), and when you choose Check for updates or Update | github.com |
