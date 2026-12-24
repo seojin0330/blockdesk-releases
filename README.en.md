@@ -16,7 +16,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 
 - Creates Paper, Purpur, Fabric and vanilla servers, and downloads the right Java for each version
 - Start, stop, restart, live console, and charts for CPU, memory and TPS
-- A record of the tunnel ping: the address for your friends is tried every 15 seconds, so you can see when it was slow or cut off in the past week
+- A record of the tunnel ping: the address for your friends is tried every 15 seconds, so you can see when it was slow or cut off in the past week. You can add other addresses to compare
 - See who is online; allow list, operators, kick, ban, and a fresh start for one player
 - Backups and restore; backups, restarts and commands on a schedule; a second copy in another folder
 - Find and install plugins and mods, check for updates, go back to the previous version if one misbehaves
@@ -107,7 +107,7 @@ It sends no usage data or statistics. Apart from looking for new versions and me
 | You connected the game tunnel (while that server is on, players come in through it) | tunnel.kairolab.kr, relay.kairolab.kr |
 | When you choose Test from outside (sends the server address) | mcsrvstat.us |
 | When you connected it to the website (stays connected while Blockdesk is on; what you see there passes through it) | blockdesk.my.id, sso-api.kairolab.kr |
-| While the server is on and an address for your friends is saved (measures the ping every 15 seconds) | that address |
+| While the server is on and an address for your friends is saved (measures the ping every 15 seconds) | that address, and any others you added to the ping record |
 | Looking for a new version (at the start and once a day, can be turned off), and when you choose Check for updates or Update | github.com |
 
 ## Problems and wishes
