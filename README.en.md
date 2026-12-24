@@ -16,7 +16,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 
 - Creates Paper, Purpur, Fabric and vanilla servers, and downloads the right Java for each version
 - Start, stop, restart, live console, and charts for CPU, memory and TPS
-- A record of the tunnel ping: the address for your friends is tried every 15 seconds, so you can see when it was slow or cut off in the past week. You can add other addresses to compare
+- A ping record: the address for your friends is tried every 15 seconds, so you can see when it was slow or cut off in the past week. You can add other addresses to compare
 - See who is online; allow list, operators, kick, ban, and a fresh start for one player
 - Backups and restore; backups, restarts and commands on a schedule; a second copy in another folder
 - Find and install plugins and mods, check for updates, go back to the previous version if one misbehaves
@@ -34,7 +34,7 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
 
 Blockdesk keeps its files and your servers in the `Blockdesk` folder in your user folder. The Blockdesk icon near the clock opens the page again. Closing Blockdesk from that icon leaves the game servers running.
 
-To start with the computer, turn on "Start Blockdesk with the computer" in Settings (top right), General, and turn on "Start this server with the computer" in each server's settings.
+To start with the computer, turn on "Start Blockdesk with the computer" in Blockdesk settings (top right), and turn on "Start this server with the computer" in each server's settings.
 
 ## Install on Linux
 
@@ -52,25 +52,25 @@ On a machine without a screen you do not need an account there. Connect it to an
 blockdesk pair
 ```
 
-Paste the code into Blockdesk on the other computer, under Settings (top right), Computers. If the two are in different places, connect them with a VPN such as Tailscale first.
+Paste the code into Blockdesk on the other computer, under Blockdesk settings (top right), Computers. If the two are in different places, connect them with a VPN such as Tailscale first.
 
 If they cannot connect, a firewall on the Linux machine may be in the way. On Ubuntu, `sudo ufw allow 6180/tcp` opens the port of Blockdesk and `sudo ufw allow 25565/tcp` the port of the game.
 
 ## Get a new version
 
-In Settings (top right), General, choose Check for updates. If there is a new version, Blockdesk downloads it and switches to it while your game servers stay on.
+In Blockdesk settings (top right), choose Check for updates. If there is a new version, Blockdesk downloads it and switches to it while your game servers stay on.
 
 Blockdesk looks for a new version when it starts and once a day, and shows "New version" at the top of the page when there is one. It never installs anything by itself. To stop it from looking, turn off "Tell me about new versions" in the same place.
 
 ## Use it from other devices
 
-At first Blockdesk opens only on the computer it runs on. To use a phone on the same Wi-Fi, turn on "Open from other devices" in Settings (top right), General. The address starts with `https://` and shows a certificate warning the first time, because Blockdesk made the certificate itself.
+At first Blockdesk opens only on the computer it runs on. To use a phone on the same Wi-Fi, turn on "Open from other devices" in Blockdesk settings (top right). The address starts with `https://` and shows a certificate warning the first time, because Blockdesk made the certificate itself.
 
-Do not open the panel's port (6180 by default) to the internet on your router. Use the website below or a VPN to manage it from outside.
+Do not open the Blockdesk port (6180 by default) to the internet on your router. Use the website below or a VPN to manage it from outside.
 
 ### Manage it from the website (being tried out)
 
-Make a code under Settings, General, Connect to the website, and enter it at [blockdesk.my.id](https://blockdesk.my.id). You then get the same page anywhere, without an open port. It needs a KairoLab account with two-step sign-in, and only approved accounts can use it for now.
+Make a code under Blockdesk settings, Connect to the website, and enter it at [blockdesk.my.id](https://blockdesk.my.id). You then get the same page anywhere, without an open port. It needs a KairoLab account with two-step sign-in, and only approved accounts can use it for now.
 
 The account that enters the code can manage every server and file, so keep the code to yourself. To stop, choose Disconnect in the same place.
 
@@ -90,12 +90,12 @@ Linux: `blockdesk reset-password name`
 
 ## Remove it
 
-- Windows: turn off autostart in Settings (top right), General, turn off all servers, close Blockdesk from its icon, then delete the `Blockdesk` folder in your user folder and the shortcuts. Your worlds and backups are in that folder, so move them first if you need them.
+- Windows: turn off autostart in Blockdesk settings (top right), turn off all servers, close Blockdesk from its icon, then delete the `Blockdesk` folder in your user folder and the shortcuts. Your worlds and backups are in that folder, so move them first if you need them.
 - Linux: turn off all servers, run `sudo blockdesk service remove`, then delete `~/Blockdesk` and `/usr/local/bin/blockdesk`.
 
 ## What Blockdesk connects to
 
-It sends no usage data or statistics. Apart from looking for new versions and measuring the tunnel ping, it connects only when you use a feature that needs it.
+It sends no usage data or statistics. Apart from looking for new versions and measuring the ping, it connects only when you use a feature that needs it.
 
 | When | Where |
 | --- | --- |
